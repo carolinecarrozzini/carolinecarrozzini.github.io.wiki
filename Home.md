@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftenor.com%2Fsearch%2Fmath-gifs&psig=AOvVaw0YCc80qMkEPLkqBg77ANwS&ust=1676646357324000&source=images&cd=vfe&ved=0CA4QjRxqFwoTCMjr88aomv0CFQAAAAAdAAAAABAE)Welcome to the carolinecarrozzini.github.io wiki!
